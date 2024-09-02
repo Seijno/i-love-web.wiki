@@ -1,5 +1,7 @@
 # Your Tribe for Life
 
+-repo: [your-tribe-for-life-squad-page](https://github.com/rutgerkock/your-tribe-for-life-squad-page)
+
 ## 2-9-24
 Vandaag was de eerste schooldag en we gaan weer druk aan de slag, na 20 minuten rondlopen op de campus hebben we de briefing gekregen van de opdracht.
 
