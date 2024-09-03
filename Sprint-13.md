@@ -12,3 +12,13 @@ We gaan met de hand van sveltekit een squadpage maken. Dit zijn de gemaakte afsp
 
 ### Teamcanvas
 ![image](https://github.com/user-attachments/assets/9c9d04bf-152e-4e59-ab24-98a6cd6ddbf3)
+
+## 3-9-24
+
+heb vandaag de schetsen gemaakt voor het project, ook heb ik een goede start gemaakt aan de sveltekit tutorial. EEN BELANGRIJKE NOTE: gebruik voor strings met functies erin de ` (linksboven de keyboard) en niet de ' (hoge komma) IK ZAT HIER MEEN HALF UUR MEE TE STRUGGELEN.....
+
+### schets
+
+![image](https://github.com/user-attachments/assets/7092f5bd-f281-458e-9949-6a5df70a218a)
+
+
