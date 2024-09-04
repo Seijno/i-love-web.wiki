@@ -26,4 +26,8 @@ Ook iets wat ik heb gezien is een interessant [artikel](https://oprearocks.mediu
 ![image](https://github.com/user-attachments/assets/dacfc864-d642-47ff-be40-d2ca6bace0c6)
 
 
+## 4-9-24
+Vandaag hadden we een lange college over sveltekit, over hoe het werkt, wat het is en een demo met hoe je er mee werkt. Hier zijn 3 vragen die ik als het goed is ga blijven weten:
 
+* Hoe maak je een basic skelet sveltekit project.
+* 
