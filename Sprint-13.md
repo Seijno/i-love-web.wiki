@@ -23,4 +23,7 @@ Ook iets wat ik heb gezien is een interessant [artikel](https://oprearocks.mediu
 
 ![image](https://github.com/user-attachments/assets/7092f5bd-f281-458e-9949-6a5df70a218a)
 
+![image](https://github.com/user-attachments/assets/dacfc864-d642-47ff-be40-d2ca6bace0c6)
+
+
 
