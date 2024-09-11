@@ -31,3 +31,11 @@ Vandaag hadden we een lange college over sveltekit, over hoe het werkt, wat het 
 
 * Hoe maak je een basic skelet sveltekit project.
 * 
+
+## 11-9
+scroll-snap-type: x mandatory;
+Scroll-snap-align/scroll-snap-type is PE dus hier hoef je geen @ supports te gebruiken
+als een css functie niet PE is en de css breekt als het device/browser het prorbeert te runnen moet je @supports gebruiken, dit zorgt dat als het niet ondersteund is dat het het niet uitvoerd.
+
+### creative coding  met js in svelte
+svelte: window on:mousemove{followPointer (functie)}
