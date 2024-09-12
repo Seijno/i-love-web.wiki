@@ -30,7 +30,25 @@ Ook iets wat ik heb gezien is een interessant [artikel](https://oprearocks.mediu
 Vandaag hadden we een lange college over sveltekit, over hoe het werkt, wat het is en een demo met hoe je er mee werkt. Hier zijn 3 vragen die ik als het goed is ga blijven weten:
 
 * Hoe maak je een basic skelet sveltekit project.
-* 
+
+## 5-9 
+Op deze dag had ik een groot probleem waar ik niet uit kwam, blijkbaar kende de VS code terminal 'npm' niet, hierdoor kon ik niet verder werken aan iets wat node/svelte gebruikten ondanks dat ik meerder artikelen/videos heb geprobeerd om te zorgen dat het weer werkte. Omdat ik daar niet verder mee kon heb ik een beetje gewerkt aan het design van de squad page.
+
+## 6-9
+Op school heb ik aan Justus gevraagd wat er aan de hand was met mijn terminal, eindstand, VS code kreeg voor een onbekende rede niet mee dat ik node had, als ik het doe in het cmd venster krijg ik wel het gewenste eindresultaat. Hierdoor moet ik gaan wennen om te werken via de cmd terminal, het is een omweg maar kan geen kwaad en ik kan gewoon verder.
+
+## 9-9
+vandaag kregen we een workshop over figma en heb ik een paar shorthands geleerd die mij gaan helpen met sneller kunnen designen, dit houd in bijv:
+* met 'r' kan je gelijk vierkanten trekken.
+* met 'o' maak je gelijk een circle.
+* met 'alt' kopieer je gelijk of maak je iets breder als je het bij de zijlijnen vastpakt.
+* met 'ctrl + g' groepeer je meerdere items
+* wat doet 'alt + shift'?
+Ook hebben we geleerd hoe je componenten maakt, hoe deed je dat ookalweer?
+
+## 10-9
+
+Vandaag heb ik veel tijd besteed aan het maken van de nieuw profile-card deze komt nu steeds verder in ontwikkeling.
 
 ## 11-9
 scroll-snap-type: x mandatory;
@@ -39,3 +57,6 @@ als een css functie niet PE is en de css breekt als het device/browser het prorb
 
 ### creative coding  met js in svelte
 svelte: window on:mousemove{followPointer (functie)}
+
+## 12-9
+Vandaag heb ik de profile card zo goed als af, achteraf had ik beter bewijslast kunnen maken door gebruik te maken van issues, maar dat kan nog als ik ergens een verbetering punt zie.
