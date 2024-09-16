@@ -60,3 +60,20 @@ svelte: window on:mousemove{followPointer (functie)}
 
 ## 12-9
 Vandaag heb ik de profile card zo goed als af, achteraf had ik beter bewijslast kunnen maken door gebruik te maken van issues, maar dat kan nog als ik ergens een verbetering punt zie.
+
+## 16-9 Prioriteiten zetten
+### Epics
+* Nieuw e-commerce website lanceren
+* Website van de overheid verbeteren
+* Website van ... optimaliseren
+
+### Stories
+* Winkelmandje toevoegen
+* Betaalmogelijkheid toevoegen
+* Website toegankelijker maken
+* Website sneller maken
+
+Stories zijn kleinere taken van een grote Epic opdracht, een userstory is nog een subdivisie van een story.
+voorbeeld userstory: 
+"Als bezoeker, wil ik producten in mijn winkelmandje kunnen doen om overzicht te houden wat ik aanschaf"
+
