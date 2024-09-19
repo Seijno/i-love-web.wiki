@@ -61,6 +61,9 @@ svelte: window on:mousemove{followPointer (functie)}
 ## 12-9
 Vandaag heb ik de profile card zo goed als af, achteraf had ik beter bewijslast kunnen maken door gebruik te maken van issues, maar dat kan nog als ik ergens een verbetering punt zie.
 
+## 13-9
+[We Love Web ‐ Vasilis van Gemert](https://github.com/Seijno/i-love-web/wiki/We-Love-Web-%E2%80%90-Vasilis-van-Gemert)
+
 ## 16-9 Prioriteiten zetten
 ### Epics
 * Nieuw e-commerce website lanceren
@@ -77,3 +80,11 @@ Stories zijn kleinere taken van een grote Epic opdracht, een userstory is nog ee
 voorbeeld userstory: 
 "Als bezoeker, wil ik producten in mijn winkelmandje kunnen doen om overzicht te houden wat ik aanschaf"
 
+## 18-9
+
+### Opleveren van een project
+* Refactored Code: gestructureerde code (conventies), semantiek, geen commented code, geen console.log(), goede tabs.
+ 
+* Readme.md: Kenmerken, live link, screenshot(s?), Instructies (uitleg over het gebruik), Installatiehandleiding, CMS Uitleg, Huisstijl (of waar die te vinden is), bijdragen? (hints voor volgene dev-teams), gebruikte bronnen, badges met gebruikte technologie,
+ 
+* Live zetten: Github pages, Vercel, Netlify, onrender
