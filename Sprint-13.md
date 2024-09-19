@@ -80,8 +80,12 @@ Stories zijn kleinere taken van een grote Epic opdracht, een userstory is nog ee
 voorbeeld userstory: 
 "Als bezoeker, wil ik producten in mijn winkelmandje kunnen doen om overzicht te houden wat ik aanschaf"
 
-## 18-9
+## 17-9
+Vandaag ben ik bezig geweest met het maken van de hifi layout voor de squad page, en heb ik die grootste deel afgekregen.
 
+## 18-9
+### Eigen vooruitgang
+* Kreeg de profilekaart live deze staat nu [hier](https://profile-card-coral-nine.vercel.app/) live
 ### Opleveren van een project
 * Refactored Code: gestructureerde code (conventies), semantiek, geen commented code, geen console.log(), goede tabs.
  
