@@ -92,3 +92,12 @@ Vandaag ben ik bezig geweest met het maken van de hifi layout voor de squad page
 * Readme.md: Kenmerken, live link, screenshot(s?), Instructies (uitleg over het gebruik), Installatiehandleiding, CMS Uitleg, Huisstijl (of waar die te vinden is), bijdragen? (hints voor volgene dev-teams), gebruikte bronnen, badges met gebruikte technologie,
  
 * Live zetten: Github pages, Vercel, Netlify, onrender
+
+## Kampvuur sessie Squadpage
+
+* Beginnen met uitgebreid project board (Hoeveelheid bij taken, DOD's, user stories, MoSCoW)
+* Elkaar voorzien van duidelijke feedback en pull-requests serieus nemen (Feedback op code) 
+* Figma bestand opzetten met styleguide (fonts/kleuren enz.) VOOR we beginnen met programmeren
+* Communicatie was best heel aardig maar kan altijd beter 
+* Resultaat: Zeer tevreden
+
