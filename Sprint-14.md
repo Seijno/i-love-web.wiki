@@ -23,21 +23,21 @@ Vandaag heb ik geprobeerd aan portflow bewijslast erin te zetten.
 
 ### Structuur
 Projectnaam
--Src
---Lib
----server// alle files die informatie hebben of gebruiken die niet in de client mogen
---Routes
----+error.svelte // vangt errors op en geeft een custom pagina
----+page.svelte
----+layout.svelte // vaste layout
---App.html
--Static// dingen zoals favicons/svg's/webp
--.gitignore // files die erin staan gaan niet mee met de pushes van github.
--.env// gevoelige informatie bijv. API wachtwoord (Komt in gitignore)
--.env.example // voorbeeld van wat er in je .env file moet zitten (komt wel in github)
--package.json // hier staan de files in die je nodig hebt om de applicatie te draaien.
--svelte.config.js // voor hosting dus aanpassen als je naar n andere hosting gaat
--vite.config.js // tool om projecten te runnen.
+* -Src
+* --Lib
+* ---server// alle files die informatie hebben of gebruiken die niet in de client mogen
+* --Routes
+* ---+error.svelte // vangt errors op en geeft een custom pagina
+* ---+page.svelte
+* ---+layout.svelte // vaste layout
+* --App.html
+* -Static// dingen zoals favicons/svg's/webp
+* -.gitignore // files die erin staan gaan niet mee met de pushes van github.
+* -.env// gevoelige informatie bijv. API wachtwoord (Komt in gitignore)
+* -.env.example // voorbeeld van wat er in je .env file moet zitten (komt wel in github)
+* -package.json // hier staan de files in die je nodig hebt om de applicatie te draaien.
+* -svelte.config.js // voor hosting dus aanpassen als je naar n andere hosting gaat
+* -vite.config.js // tool om projecten te runnen.
 
 ### Routing
 Laat dit na checken want dit moet goed gaan in het begin van het project.
