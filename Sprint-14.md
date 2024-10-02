@@ -77,7 +77,8 @@ In index.js: export {default as Header} from "Header.svelte"
 * Good design makes a product understandable
 * Good design is thorough down to the last detail
 
-Feed forward is a good understandable design
-Thorough to the last detail: je moet alles met bewustheid designen (Sanne website als voorbeeld)
+Feed forward is a good understandable design.
 
+Thorough to the last detail: je moet alles met bewustheid designen (Sanne website als voorbeeld).
 
+As little as possible, je focused op het essentiële, niet in general weinig design. 
