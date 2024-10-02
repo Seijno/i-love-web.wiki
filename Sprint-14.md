@@ -65,3 +65,19 @@ In index.js: export {default as Header} from "Header.svelte"
 
 ### belangrijke weetjes
 * Async // dit is nodig om informatie met server en client over te laten lopen. (MUST)
+
+## 2-10 Design Critique 
+### 10 (8) principles of good design
+* Good design is innovation
+* Good design makes a product usefull
+* Good design is eastatic
+* Good design is honest
+* Good design is long lasting
+* Good design is as little design as possible
+* Good design makes a product understandable
+* Good design is thorough down to the last detail
+
+Feed forward is a good understandable design
+Thorough to the last detail: je moet alles met bewustheid designen (Sanne website als voorbeeld)
+
+
