@@ -82,3 +82,5 @@ Feed forward is a good understandable design.
 Thorough to the last detail: je moet alles met bewustheid designen (Sanne website als voorbeeld).
 
 As little as possible, je focused op het essentiële, niet in general weinig design. 
+
+### 
