@@ -28,3 +28,7 @@
 * Open minded
 * Vraag jezelf wat je werk brengt en vraag om feedback
 * Spendeer tijd erin
+
+## credit
+
+[Liefsamsterdam](https://liefamsterdam.nl/?source=g&device=c&campaignid=19018830878&adgroupid=146600582609&gad_source=1&gclid=Cj0KCQjwpP63BhDYARIsAOQkATb8qbFOHLq5C41cAi30dazI6MIzuquYwOjfZH_YUtCAgIJf39rd-gcaAqoJEALw_wcB)
