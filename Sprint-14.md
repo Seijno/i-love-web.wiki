@@ -83,4 +83,39 @@ Thorough to the last detail: je moet alles met bewustheid designen (Sanne websit
 
 As little as possible, je focused op het essentiële, niet in general weinig design. 
 
-### 
+## 7-10 Project methodiek
+
+### Software developer is moeilijk
+er zijn super veel delen die onder de software developer term valt.
+
+### Waterval vs agile
+waterval: uitvoerige documentatie
+* Specification-related paradigm
+het verschil zit in de manier van werken, agile is een stuk meer interatiever.
+
+Scrum is een effectieve en flexibele manier van werken aan complexe projecten.
+Werkwijze:
+* Product owner
+* Scrum master
+* Scrum team
+* Stakeholder
+* Sprint
+* Sprint planning
+* Sprint review
+* Retrospect
+* Epic
+* User stories
+* Taak
+* DOD
+* Estimation meeting
+* Daily scrum (standup, checkout)
+* Product Backlog
+
+### agile team
+* Autonoom
+* Multi-functioneel
+* Veel interactie
+
+### Opdracht (Get more Agile)
+1. Benoem rollen iets explicieter en wes je bewust van de waarde van jouw rol voor het team.
+2. benoem fasering en werkwijze explicieter en bedien je van de kracht van projectmethodiek
