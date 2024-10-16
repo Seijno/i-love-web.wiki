@@ -151,7 +151,7 @@ basicly betaalende users hebben voorang op feddback, betaal je niet en meerdere 
 * directus academy
 dit is een goede oplek om meer te leren over directus
 
-#ILW Shyanta Vleugel (triple/hypersolid)
+# ILW Shyanta Vleugel (triple/hypersolid)
 Techlead
 
 ## triple/hyperfocus
