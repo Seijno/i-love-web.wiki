@@ -138,6 +138,7 @@ lijkt op het pokeren
 ## Notes
 * Your going to make some shitty decisions
 * Root decisions in user needs
+* you got this ([site](https://yougotthis.io/))
 
 ## feedback naar directus
 * users worden niet vaak hun klanten
@@ -146,4 +147,6 @@ lijkt op het pokeren
 * overige users kunnen via x of andere socials feedback geven die directus opneemt soms.
 basicly betaalende users hebben voorang op feddback, betaal je niet en meerdere mensen komen erop dan doen ze het ook om meer engagement te krijgen
 
-## Imposter syndroom
+## Directus tv
+* directus academy
+dit is een goede oplek om meer te leren over directus
