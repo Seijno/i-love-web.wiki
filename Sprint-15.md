@@ -49,7 +49,7 @@ bron: factors for choosing a techstack
 Jam stack
 User experience DX (Developer Experience) Development Principles
 
-# ILW Directus Kevin 16-10
+# ILW Directus Kevin (16-10)
 
 Directus house
 
@@ -150,3 +150,80 @@ basicly betaalende users hebben voorang op feddback, betaal je niet en meerdere 
 ## Directus tv
 * directus academy
 dit is een goede oplek om meer te leren over directus
+
+#ILW Shyanta Vleugel (triple/hypersolid)
+Techlead
+
+## triple/hyperfocus
+* 25 jaar
+* 250+ tech & design liefhebbers
+* development is core (Design 2e)(Technical Operations 3e)(Data & Insights 4e)
+* 24+ klanten (ajax, delta, post nl, heineken, disney, ziggo, npo, vodafone etc..)
+
+### cultuur
+"we willen mooie dingen maken met mooie mensen"
+* delen projecten ervaringen en innovaties met andere
+* willen voorop blijven op de nieuwe technieken
+* Zoeken conferenties, geinspireerd en up to date blijvend.
+* houden van feestjes.
+
+## webteam
+### over
+#### React Native
+* React basic
+* Styling werkt wat anders
+* mogelijkheid tot native componenten inladen/gebruiken
+* Nieuwe componentie begonnen met Fleurametz
+#### Web
+* React/svelte
+* Afhankelijk van type project
+* Bestaat het al in react? dus blijft react
+* Nieuw? Svelte voor nieuwe onafhankelijke projecten
+#### Smart TV
+* "Gewoon" een website
+* Niet zo smart
+* maakt gebruik van vaste positionering
+
+### way of working
+* Scrum
+* Daily standup
+* Refinements
+* Retrospectives
+* Sprint reviews/planning
+* techlead & product owner rol
+* JIRA ticket managment
+* GIT Code reviews
+* Conventional Commits
+
+### Techstack
+* React ()
+* Svelte (Web/Smart TV)
+* HTML
+* CSS
+* Typescript
+#### Componenten
+* Elke competentie werkt met dezelfde taal
+* Kennissessie zijn belangrijk
+* Coding guidelines zijn deelbaar
+#### Verschillen
+* Elk team werkt aan een ander type product
+* Elke product heeft zijn bijzonderheden
+* Elke product heeft andere afhankelijkheden
+* API
+* etc
+
+### Invloed op techstack
+* SEO Performance
+* Machines met weinig performance?
+* Eenmalige website?
+* Wens voor animaties?
+
+### Tech tips
+* DRY
+* Componenten zijn helig
+
+### Notes (Bronnen)
+* Conferenties
+* Proofstacken (Sprint 15)
+
+
