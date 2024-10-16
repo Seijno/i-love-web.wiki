@@ -226,4 +226,19 @@ Techlead
 * Conferenties
 * Proofstacken (Sprint 15)
 
+# Justus presenteren van argument
+## Wat is logica en waarom zou je het gebruiken?
+* logica gebruik je al je hele leven
+* in fdnd gebruik je ook logica in maken van websites
+### Logica is een systeem voor solide argumentatie
+* Operatoren in js: &&, if(){} etc..
 
+## Het argumentatie process in 4 stappen
+### formuleer een standpunt en selecteer argumenten
+Vind voor en tegen argumenten
+
+### Maak een argumentatieschema
+zet alle v0or en tegen naast mekaar en kijk welke het sterkste is uiteindelijk.
+
+### Beoordelen van aanvaardbaarheid
+### Argumentatieschema uitwerken
