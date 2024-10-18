@@ -13,5 +13,5 @@
 Dion zit tot hedendaags nogsteeds te kijken wat bij hem past, hier liet hij enkele voorbeelden zien die toch niet helemaal goed bij hem voelden.
 
 ## Bronnen
-[activetheory.net](https://activetheory.net/)
-[easing.net](https://easings.net/)
+- [activetheory.net](https://activetheory.net/)
+- [easing.net](https://easings.net/)
